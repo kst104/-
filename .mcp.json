@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "typecast": {
+      "type": "http",
+      "url": "https://typecast-api-docs-web-production.up.railway.app/mcp",
+      "headers": {
+        "X-API-KEY": "proxy-injected"
+      }
+    }
+  }
+}
